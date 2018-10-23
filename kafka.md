@@ -3,7 +3,7 @@
 - RabbitMQ:AMQP(Advance Message Queue Protocol)规范
 - kafka:并非某种规范实现，灵活性和性能是优势
 
-kfka快速上手：
+kafka快速上手：
 下载并解压kafka压缩包
 运行服务
 
